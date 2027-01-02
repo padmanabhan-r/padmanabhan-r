@@ -208,7 +208,7 @@ def strip(name, rows):
 
 
 WIDE = [[["Brain simulation", "Voice AI", "Accessibility", "Phone calls"], ["Robotics", "3D games", "Offline AI", "Hardware"]],
-        [["Sounds of history", "Pixel arcades", "Developer tools", "Android"], ["AI agents", "Music", "Raspberry Pi", "Stories for kids"]]]
+        [["Real-time systems", "Pixel arcades", "Developer tools", "Android"], ["AI agents", "Music", "Raspberry Pi", "Stories for kids"]]]
 
 
 if __name__ == "__main__":
@@ -221,7 +221,6 @@ if __name__ == "__main__":
     card("camera", "Camera Holder", ["A robot camera for keyhole surgery", "training. It freezes when it's unsure."], "See how it works")
     card("boss", "Boss Fight", ["Whatever drives you mad comes alive", "on your desk. Now fight it."], "Start the fight")
     card("timbul", "Timbul", ["A textbook picture becomes raised dots", "a blind student can feel and ask about."], "Feel the page")
-    card("chrono", "Chronoscapes", ["Digs through old newspapers and stories", "and brings back how history sounded."], "Listen back")
     card("hold", "On Hold", ["Calls customer care, fights the robot", "menu, and rings you when a person answers."], "Skip the queue")
     card("zero", "ZeroBars AI", ["An assistant that runs on the phone", "itself, for when there's no signal."], "Go off the grid")
     card("rhythm", "Rhythm Kingdom", ["You move the monkey. The beat does", "everything else, ready or not."], "Catch the beat")
